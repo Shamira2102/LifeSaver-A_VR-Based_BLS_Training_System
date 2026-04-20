@@ -14,6 +14,4 @@ A VR-based training system that simulates real-life emergency scenarios to teach
 - C#
 - VR SDK
 
-## 🎥 Demo Video
-[▶️ Watch Demo Video](./demo-video.mp4)
 
