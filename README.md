@@ -15,5 +15,5 @@ A VR-based training system that simulates real-life emergency scenarios to teach
 - VR SDK
 
 ## 🎥 Demo Video
-▶️ [Download / Watch Video](./Basic%20Life%20Support%20Final.mp4?raw=true)
+▶️ [Download Demo Video](./Basic%20Life%20Support%20Final.mp4)
 
