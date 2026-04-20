@@ -15,5 +15,5 @@ A VR-based training system that simulates real-life emergency scenarios to teach
 - VR SDK
 
 ## 🎥 Demo Video
-▶️ [Watch Demo Video](./demo-video.mp4)
+▶️ [Watch Demo Video](https://github.com/Shamira2102/LifeSaver-A_VR-Based_BLS_Training_System/raw/main/Basic%20Life%20Support%20Final.mp4)
 
