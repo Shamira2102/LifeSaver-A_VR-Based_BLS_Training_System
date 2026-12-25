@@ -135,14 +135,14 @@ These are simulation metrics, not a certification of medical competency.
 A logical view of the application, not a script-level dependency diagram.
 
 ```mermaid
-flowchart TD
-    A["VR Hardware<br/>Meta Quest 3"] --> B["XR Layer<br/>OpenXR and XR Interaction Toolkit"]
-    B --> C["Application Logic<br/>C# and Unity events"]
-    C --> D["Simulation<br/>Environment and virtual patient"]
-    C --> E["Animation<br/>Hands and Animator controllers"]
-    C --> F["Performance<br/>Score, timer and evaluation"]
-    C --> G["VR UI<br/>Menus and instructions"]
-    F --> H["Module Analysis Dashboard"]
+graph TD
+    A[Meta Quest 3] --> B[XR Interaction Toolkit]
+    B --> C[C Sharp Application Logic]
+    C --> D[Virtual Environment]
+    C --> E[Hand Animation System]
+    C --> F[Score and Timer]
+    C --> G[VR User Interface]
+    F --> H[Module Analysis Dashboard]
 ```
 
 ## Application Workflow
@@ -150,16 +150,19 @@ flowchart TD
 The learning path follows **Learn → Interact → Practise → Evaluate**.
 
 ```mermaid
-flowchart TD
-    A(["Launch application"]) --> B["Map Selection"]
-    B --> C{"Choose training"}
-    C --> D["Awareness Module<br/>Guided learning"]
-    C --> E["Practice Module<br/>Scored simulation"]
-    D -. "Recommended next step" .-> E
-    E --> F["Assess patient and call ambulance"]
-    F --> G["CPR interaction"]
-    G --> H["Module Analysis"]
-    H -. "Practise again" .-> E
+graph TD
+    A[Launch LifeSaver VR] --> B[Map Selection]
+    B --> C{Select Module}
+    C --> D[Awareness Module]
+    C --> E[Practice Module]
+    D --> F[Guided Learning]
+    F --> E
+    E --> G[Patient Assessment]
+    G --> H[Ambulance Calling]
+    H --> I[CPR Interaction]
+    I --> J[Score and Timer]
+    J --> K[Module Analysis]
+    K --> L[Performance Feedback]
 ```
 
 ## Technology Stack
@@ -191,15 +194,16 @@ flowchart TD
 
 ```mermaid
 sequenceDiagram
-    actor U as Learner
-    participant X as XR Interaction
-    participant L as C# Logic
+    participant U as Learner
+    participant X as XR System
+    participant L as Application Logic
     participant S as Score and Timer
-    participant UI as VR Interface
-    U->>X: Performs an action
-    X->>L: Raises interaction event
-    L->>S: Updates score or time where applicable
-    L->>UI: Updates training feedback
+    participant I as VR Interface
+
+    U->>X: Perform VR interaction
+    X->>L: Trigger interaction event
+    L->>S: Update performance metrics
+    L->>I: Display training feedback
 ```
 
 ## Unity Scene Structure
